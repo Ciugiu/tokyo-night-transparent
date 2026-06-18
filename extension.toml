@@ -1,0 +1,7 @@
+id = "tokyo-night-transparent-theme"
+name = "Tokyo Night Transparent"
+version = "1.0.0"
+schema_version = 1
+authors = ["Ciugiu"]
+description = "Tokyo Night for Zed with a transparent/blurred UI; syntax colors matched to the original Tokyo Night theme by Enkia"
+repository = "https://github.com/Ciugiu/tokyo-night-transparent"
