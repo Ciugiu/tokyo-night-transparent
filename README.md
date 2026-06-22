@@ -1,5 +1,7 @@
 # Tokyo Night Transparent
 
+![Preview](./Preview.png)
+
 A [Zed](https://zed.dev) theme: the **Tokyo Night** palette with a
 transparent / blurred UI.
 
